@@ -1,69 +1,100 @@
-# React + TypeScript + Vite
+# React useReducer 演示项目
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+这个项目包含了基于React官方文档的完整useReducer示例集合，展示了如何在实际项目中使用useReducer进行状态管理。
 
-Currently, two official plugins are available:
+## 📁 项目结构
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```
+src/
+├── components/           # 组件目录
+│   ├── DemoApp.tsx      # 主演示应用
+│   ├── DemoApp.css      # 主应用样式
+│   ├── TaskApp/         # 任务管理应用
+│   │   ├── TaskApp.tsx  # 主组件
+│   │   ├── TaskApp.css  # 样式文件
+│   │   ├── AddTask.tsx  # 添加任务组件
+│   │   ├── Task.tsx     # 单个任务组件
+│   │   └── TaskList.tsx # 任务列表组件
+│   └── Messenger/       # 消息应用
+│       ├── Messenger.tsx    # 主组件
+│       ├── Messenger.css    # 样式文件
+│       ├── ContactList.tsx  # 联系人列表
+│       └── Chat.tsx         # 聊天组件
+├── reducers/            # Reducer函数
+│   ├── tasksReducer.ts  # 任务管理reducer
+│   └── messengerReducer.ts # 消息应用reducer
+├── types/               # TypeScript类型定义
+│   └── index.ts         # 所有类型定义
+├── hooks/               # 自定义Hooks
+│   └── useCustomReducer.ts # 自定义useReducer实现
+├── __tests__/           # 测试文件
+│   ├── tasksReducer.test.ts
+│   └── messengerReducer.test.ts
+└── README.md           # 项目说明
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🚀 快速开始
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+1. **安装依赖**
+   ```bash
+   pnpm install
+   ```
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+2. **启动开发服务器**
+   ```bash
+   pnpm dev
+   ```
+
+3. **运行测试**
+   ```bash
+   pnpm test
+   ```
+
+## 📚 演示内容
+
+### 1. 任务管理应用 (TaskApp)
+- 展示基础的useReducer用法
+- 包含添加、编辑、删除、完成任务功能
+- 演示如何处理复杂的状态更新逻辑
+
+### 2. 消息应用 (Messenger)
+- 展示多联系人消息管理
+- 演示如何处理嵌套状态结构
+- 展示状态在组件间的传递
+
+### 3. 自定义实现
+- 从零实现useReducer Hook
+- 展示带日志功能的useReducer
+- 展示带验证功能的useReducer
+
+## 🔧 技术特性
+
+- **TypeScript支持**: 完整的类型定义
+- **测试覆盖**: 包含reducer函数的单元测试
+- **响应式设计**: 适配移动端和桌面端
+- **模块化架构**: 清晰的文件组织结构
+- **最佳实践**: 遵循React和TypeScript最佳实践
+
+## 📖 学习资源
+
+- 查看 `React-Reducer状态管理详解.md` 了解详细的理论知识
+- 查看源码了解实际实现
+- 运行测试了解如何测试reducer
+
+## 🎯 核心概念演示
+
+1. **Reducer纯函数**: 所有reducer都是纯函数，相同输入产生相同输出
+2. **不可变更新**: 使用扩展运算符和数组方法进行不可变更新
+3. **Action设计**: 描述用户行为而不是状态变化
+4. **类型安全**: 使用TypeScript确保类型安全
+5. **测试策略**: 独立测试reducer函数
+
+## 🔍 代码亮点
+
+- 完整的TypeScript类型定义
+- 模块化的组件设计
+- 可复用的reducer模式
+- 完善的错误处理
+- 响应式UI设计
+
+这个项目是学习React useReducer的完整参考实现，可以作为实际项目的起点或学习材料。
