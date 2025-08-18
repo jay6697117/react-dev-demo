@@ -1,48 +1,82 @@
 .task-app {
-  max-width: 100%; /* 使用父容器的全部宽度 */
+  max-width: 100%;
   margin: 0;
-  padding: 20px;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  padding: var(--space-8);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Inter', sans-serif;
+  background: linear-gradient(135deg, var(--gray-50) 0%, white 100%);
+  min-height: 500px;
 }
 
 .task-app h1 {
-  color: #333;
+  color: var(--gray-900);
   text-align: center;
-  margin-bottom: 30px;
+  margin-bottom: var(--space-8);
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  background: linear-gradient(135deg, var(--primary-600), var(--primary-800));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 /* 添加任务表单 */
 .add-task-form {
   display: flex;
-  gap: 10px;
-  margin-bottom: 20px;
+  gap: var(--space-3);
+  margin-bottom: var(--space-8);
+  padding: var(--space-6);
+  background: white;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--gray-200);
 }
 
 .task-input {
   flex: 1;
-  padding: 10px;
-  border: 2px solid #ddd;
-  border-radius: 4px;
-  font-size: 16px;
+  padding: var(--space-4) var(--space-5);
+  border: 2px solid var(--gray-200);
+  border-radius: var(--radius-lg);
+  font-size: 1rem;
+  font-weight: 500;
+  background: var(--gray-50);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  color: var(--gray-900);
 }
 
 .task-input:focus {
   outline: none;
-  border-color: #007bff;
+  border-color: var(--primary-500);
+  background: white;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.task-input::placeholder {
+  color: var(--gray-400);
 }
 
 .add-button {
-  padding: 10px 20px;
-  background-color: #007bff;
+  padding: var(--space-4) var(--space-6);
+  background: linear-gradient(135deg, var(--primary-500), var(--primary-600));
   color: white;
   border: none;
-  border-radius: 4px;
+  border-radius: var(--radius-lg);
   cursor: pointer;
-  font-size: 16px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: var(--shadow-sm);
 }
 
 .add-button:hover {
-  background-color: #0056b3;
+  background: linear-gradient(135deg, var(--primary-600), var(--primary-700));
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.add-button:active {
+  transform: translateY(0);
+  box-shadow: var(--shadow-sm);
 }
 
 /* 任务列表 */
@@ -50,99 +84,174 @@
   list-style: none;
   padding: 0;
   margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
 }
 
 .task-item {
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 15px;
-  border: 1px solid #ddd; /* 增强边框对比度 */
-  border-radius: 4px;
-  margin-bottom: 10px;
-  background-color: #ffffff; /* 使用纯白背景确保最佳对比度 */
+  gap: var(--space-4);
+  padding: var(--space-5);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-xl);
+  margin-bottom: 0;
+  background: white;
   cursor: pointer;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); /* 添加轻微阴影增强视觉层次 */
+  box-shadow: var(--shadow-sm);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.task-item::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: linear-gradient(180deg, var(--primary-400), var(--primary-600));
+  transform: scaleY(0);
+  transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .task-item:hover {
-  background-color: #f8f9fa; /* 悬停时使用更明显的背景色 */
-  border-color: #adb5bd; /* 悬停时增强边框颜色 */
+  background: var(--gray-50);
+  border-color: var(--gray-300);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.task-item:hover::before {
+  transform: scaleY(1);
 }
 
 .task-checkbox {
-  width: 18px;
-  height: 18px;
+  width: 20px;
+  height: 20px;
   cursor: pointer;
+  accent-color: var(--primary-500);
+  border-radius: var(--radius-sm);
 }
 
 .task-text {
   flex: 1;
-  font-size: 16px;
-  color: #333; /* 确保在白色背景下有足够的对比度 */
+  font-size: 1rem;
+  color: var(--gray-900);
+  font-weight: 500;
+  line-height: 1.5;
 }
 
 .task-text.completed {
   text-decoration: line-through;
-  color: #666; /* 提高已完成任务的可读性 */
+  color: var(--gray-500);
+  opacity: 0.7;
 }
 
 .task-edit-input {
   flex: 1;
-  padding: 5px;
-  border: 1px solid #ddd;
-  border-radius: 3px;
-  font-size: 16px;
+  padding: var(--space-2) var(--space-3);
+  border: 2px solid var(--gray-200);
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  font-weight: 500;
+  background: var(--gray-50);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.task-edit-input:focus {
+  outline: none;
+  border-color: var(--primary-500);
+  background: white;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
 }
 
 .edit-button, .save-button, .delete-button {
-  padding: 5px 10px;
+  padding: var(--space-2) var(--space-3);
   border: none;
-  border-radius: 3px;
+  border-radius: var(--radius-md);
   cursor: pointer;
-  font-size: 14px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: var(--shadow-sm);
 }
 
 .edit-button {
-  background-color: #28a745;
+  background: linear-gradient(135deg, var(--success), #059669);
   color: white;
 }
 
 .edit-button:hover {
-  background-color: #218838;
+  background: linear-gradient(135deg, #059669, #047857);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
 }
 
 .save-button {
-  background-color: #007bff;
+  background: linear-gradient(135deg, var(--info), #2563eb);
   color: white;
 }
 
 .save-button:hover {
-  background-color: #0056b3;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
 }
 
 .delete-button {
-  background-color: #dc3545;
+  background: linear-gradient(135deg, var(--error), #dc2626);
   color: white;
 }
 
 .delete-button:hover {
-  background-color: #c82333;
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
 }
 
 /* 统计信息 */
 .task-stats {
-  margin-top: 20px;
-  padding: 15px;
-  background-color: #e9ecef;
-  border-radius: 4px;
+  margin-top: var(--space-8);
+  padding: var(--space-6);
+  background: linear-gradient(135deg, var(--primary-50) 0%, white 100%);
+  border-radius: var(--radius-xl);
   display: flex;
   justify-content: space-around;
   text-align: center;
+  border: 1px solid var(--primary-200);
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+}
+
+.task-stats::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary-400), var(--primary-600), var(--primary-500));
 }
 
 .task-stats p {
   margin: 0;
-  font-weight: bold;
-  color: #333; /* 增强统计信息的对比度 */
+  font-weight: 700;
+  color: var(--gray-800);
+  font-size: 1rem;
+  position: relative;
+}
+
+.task-stats p:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: -50%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 60%;
+  background: var(--gray-300);
 }
