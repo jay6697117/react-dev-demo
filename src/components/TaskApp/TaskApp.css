@@ -1,6 +1,6 @@
 .task-app {
-  max-width: 600px;
-  margin: 0 auto;
+  max-width: 100%; /* 使用父容器的全部宽度 */
+  margin: 0;
   padding: 20px;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
 }
@@ -57,15 +57,17 @@
   align-items: center;
   gap: 10px;
   padding: 15px;
-  border: 1px solid #eee;
+  border: 1px solid #ddd; /* 增强边框对比度 */
   border-radius: 4px;
   margin-bottom: 10px;
-  background-color: #f9f9f9;
+  background-color: #ffffff; /* 使用纯白背景确保最佳对比度 */
   cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); /* 添加轻微阴影增强视觉层次 */
 }
 
 .task-item:hover {
-  background-color: #f0f0f0;
+  background-color: #f8f9fa; /* 悬停时使用更明显的背景色 */
+  border-color: #adb5bd; /* 悬停时增强边框颜色 */
 }
 
 .task-checkbox {
@@ -77,11 +79,12 @@
 .task-text {
   flex: 1;
   font-size: 16px;
+  color: #333; /* 确保在白色背景下有足够的对比度 */
 }
 
 .task-text.completed {
   text-decoration: line-through;
-  color: #888;
+  color: #666; /* 提高已完成任务的可读性 */
 }
 
 .task-edit-input {
@@ -141,5 +144,5 @@
 .task-stats p {
   margin: 0;
   font-weight: bold;
-  color: #495057;
+  color: #333; /* 增强统计信息的对比度 */
 }

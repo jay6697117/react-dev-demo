@@ -25,9 +25,9 @@ export default function TestDemo() {
           id: 3,
           text: '测试代码',
         };
-        
+
         const newState = tasksReducer(initialTasks, action);
-        
+
         expect(newState).toHaveLength(3);
         expect(newState[2]).toEqual({
           id: 3,
@@ -41,16 +41,16 @@ export default function TestDemo() {
           type: 'deleted',
           id: 1,
         };
-        
+
         const newState = tasksReducer(initialTasks, action);
-        
+
         expect(newState).toHaveLength(1);
         expect(newState.find(t => t.id === 1)).toBeUndefined();
       });
 
       test('应该处理未知action', () => {
         const action = { type: 'unknown' } as any;
-        
+
         expect(() => tasksReducer(initialTasks, action)).toThrow('未知 action');
       });
     });
@@ -62,9 +62,9 @@ export default function TestDemo() {
           type: 'changed_selection',
           contactId: 2,
         };
-        
+
         const newState = messengerReducer(initialState, action);
-        
+
         expect(newState.selectedId).toBe(2);
       });
 
@@ -73,9 +73,9 @@ export default function TestDemo() {
           type: 'edited_message',
           message: 'Hello, world!',
         };
-        
+
         const newState = messengerReducer(initialState, action);
-        
+
         expect(newState.messages[initialState.selectedId]).toBe('Hello, world!');
       });
     });
@@ -89,9 +89,9 @@ export default function TestDemo() {
     <div className="test-demo">
       <h2>测试演示</h2>
       <p>这里演示了如何测试 reducer 函数。点击运行测试查看结果。</p>
-      
-      <button 
-        onClick={runTests} 
+
+      <button
+        onClick={runTests}
         disabled={isRunning}
         className="run-tests-button"
       >
@@ -109,11 +109,11 @@ export default function TestDemo() {
               ❌ 失败: {testResults.filter(r => !r.passed).length}
             </span>
           </div>
-          
+
           <ul className="test-list">
             {testResults.map((result, index) => (
-              <li 
-                key={index} 
+              <li
+                key={index}
                 className={`test-item ${result.passed ? 'passed' : 'failed'}`}
               >
                 <span className="test-name">{result.name}</span>
@@ -140,8 +140,9 @@ export default function TestDemo() {
       <style jsx>{`
         .test-demo {
           padding: 20px;
-          max-width: 800px;
-          margin: 0 auto;
+          max-width: 100%; /* 使用父容器的全部宽度 */
+          margin: 0;
+          color: #333; /* 确保主要文本有足够的对比度 */
         }
 
         .run-tests-button {
@@ -210,6 +211,7 @@ export default function TestDemo() {
 
         .test-name {
           font-weight: 500;
+          color: #333; /* 确保测试名称清晰可见 */
         }
 
         .error-message {

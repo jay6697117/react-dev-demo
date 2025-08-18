@@ -53,50 +53,52 @@ export default function DemoApp() {
 
   return (
     <div className="demo-app">
-      <header className="demo-header">
-        <h1>React useReducer 演示应用</h1>
-        <p>基于官方文档的完整示例集合</p>
+      <div className="demo-app-container">
+        <header className="demo-header">
+          <h1>React useReducer 演示应用</h1>
+          <p>基于官方文档的完整示例集合</p>
 
-        <nav className="demo-nav">
-          <button
-            className={`nav-button ${activeDemo === 'tasks' ? 'active' : ''}`}
-            onClick={() => setActiveDemo('tasks')}
-          >
-            任务管理应用
-          </button>
-          <button
-            className={`nav-button ${activeDemo === 'messenger' ? 'active' : ''}`}
-            onClick={() => setActiveDemo('messenger')}
-          >
-            消息应用
-          </button>
-          <button
-            className={`nav-button ${activeDemo === 'tests' ? 'active' : ''}`}
-            onClick={() => setActiveDemo('tests')}
-          >
-            测试演示
-          </button>
-          <button
-            className={`nav-button ${activeDemo === 'custom' ? 'active' : ''}`}
-            onClick={() => setActiveDemo('custom')}
-          >
-            自定义实现
-          </button>
-        </nav>
-      </header>
+          <nav className="demo-nav">
+            <button
+              className={`nav-button ${activeDemo === 'tasks' ? 'active' : ''}`}
+              onClick={() => setActiveDemo('tasks')}
+            >
+              任务管理应用
+            </button>
+            <button
+              className={`nav-button ${activeDemo === 'messenger' ? 'active' : ''}`}
+              onClick={() => setActiveDemo('messenger')}
+            >
+              消息应用
+            </button>
+            <button
+              className={`nav-button ${activeDemo === 'tests' ? 'active' : ''}`}
+              onClick={() => setActiveDemo('tests')}
+            >
+              测试演示
+            </button>
+            <button
+              className={`nav-button ${activeDemo === 'custom' ? 'active' : ''}`}
+              onClick={() => setActiveDemo('custom')}
+            >
+              自定义实现
+            </button>
+          </nav>
+        </header>
 
-      <main className="demo-content">
-        {renderDemo()}
-      </main>
+        <main className="demo-content">
+          {renderDemo()}
+        </main>
 
-      <footer className="demo-footer">
-        <p>
-          📚 查看 <code>React-Reducer状态管理详解.md</code> 了解详细说明
-        </p>
-        <p>
-          💻 源码位于 <code>src/components/</code> 目录
-        </p>
-      </footer>
+        <footer className="demo-footer">
+          <p>
+            📚 查看 <code>React-Reducer状态管理详解.md</code> 了解详细说明
+          </p>
+          <p>
+            💻 源码位于 <code>src/components/</code> 目录
+          </p>
+        </footer>
+      </div>
     </div>
   );
 }
