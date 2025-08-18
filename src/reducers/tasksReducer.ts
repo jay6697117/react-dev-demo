@@ -1,4 +1,4 @@
-import { TasksState, TaskAction } from '../types';
+import type { TasksState, TaskAction } from '../types';
 
 export const initialTasks: TasksState = [
   { id: 0, text: '参观卡夫卡博物馆', done: true },
@@ -41,11 +41,11 @@ export function tasksReducerWithLogging(tasks: TasksState, action: TaskAction): 
   console.group(`Action: ${action.type}`);
   console.log('Previous State:', tasks);
   console.log('Action:', action);
-  
+
   const newState = tasksReducer(tasks, action);
-  
+
   console.log('Next State:', newState);
   console.groupEnd();
-  
+
   return newState;
 }
