@@ -310,7 +310,7 @@ import { initialState, messengerReducer } from './messengerReducer';
 
 export default function Messenger() {
   const [state, dispatch] = useReducer(messengerReducer, initialState);
-  const message = state.message;
+  const message = state.messages[state.selectedId];
   const contact = contacts.find((c) => c.id === state.selectedId);
 
   return (
@@ -493,6 +493,299 @@ export function useReducer(reducer, initialState) {
 function dispatch(action) {
   setState((s) => reducer(s, action));
 }
+```
+
+## 🔷 TypeScript 类型定义
+
+### 基础类型定义
+
+```typescript
+// 定义状态类型
+interface Task {
+  id: number;
+  text: string;
+  done: boolean;
+}
+
+type TasksState = Task[];
+
+// 定义Action类型
+type TaskAction =
+  | { type: 'added'; id: number; text: string }
+  | { type: 'changed'; task: Task }
+  | { type: 'deleted'; id: number };
+
+// Reducer函数类型
+const tasksReducer = (state: TasksState, action: TaskAction): TasksState => {
+  switch (action.type) {
+    case 'added':
+      return [
+        ...state,
+        {
+          id: action.id,
+          text: action.text,
+          done: false,
+        },
+      ];
+    case 'changed':
+      return state.map((t) =>
+        t.id === action.task.id ? action.task : t
+      );
+    case 'deleted':
+      return state.filter((t) => t.id !== action.id);
+    default:
+      return state;
+  }
+};
+
+// 组件中使用
+const TaskApp: React.FC = () => {
+  const [tasks, dispatch] = useReducer(tasksReducer, []);
+
+  const handleAddTask = (text: string) => {
+    dispatch({
+      type: 'added',
+      id: Date.now(),
+      text,
+    });
+  };
+
+  return (
+    <div>
+      {/* 组件内容 */}
+    </div>
+  );
+};
+```
+
+### 复杂状态类型定义
+
+```typescript
+// 复杂应用状态
+interface AppState {
+  tasks: Task[];
+  filter: 'all' | 'active' | 'completed';
+  loading: boolean;
+  error: string | null;
+}
+
+// 联合类型Action
+type AppAction =
+  | { type: 'tasks/add'; payload: Omit<Task, 'id'> }
+  | { type: 'tasks/toggle'; payload: { id: number } }
+  | { type: 'tasks/delete'; payload: { id: number } }
+  | { type: 'filter/set'; payload: AppState['filter'] }
+  | { type: 'loading/set'; payload: boolean }
+  | { type: 'error/set'; payload: string | null };
+
+// 类型安全的Reducer
+const appReducer = (state: AppState, action: AppAction): AppState => {
+  switch (action.type) {
+    case 'tasks/add':
+      return {
+        ...state,
+        tasks: [
+          ...state.tasks,
+          { ...action.payload, id: Date.now() },
+        ],
+      };
+    case 'filter/set':
+      return {
+        ...state,
+        filter: action.payload,
+      };
+    default:
+      return state;
+  }
+};
+```
+
+## 🧪 测试示例
+
+### 测试Reducer函数
+
+```typescript
+// tasksReducer.test.ts
+import { tasksReducer, TaskAction, Task } from './tasksReducer';
+
+describe('tasksReducer', () => {
+  const initialState: Task[] = [
+    { id: 1, text: '学习React', done: false },
+    { id: 2, text: '写文档', done: true },
+  ];
+
+  test('应该添加新任务', () => {
+    const action: TaskAction = {
+      type: 'added',
+      id: 3,
+      text: '测试代码',
+    };
+
+    const newState = tasksReducer(initialState, action);
+
+    expect(newState).toHaveLength(3);
+    expect(newState[2]).toEqual({
+      id: 3,
+      text: '测试代码',
+      done: false,
+    });
+  });
+
+  test('应该删除任务', () => {
+    const action: TaskAction = {
+      type: 'deleted',
+      id: 1,
+    };
+
+    const newState = tasksReducer(initialState, action);
+
+    expect(newState).toHaveLength(1);
+    expect(newState.find(t => t.id === 1)).toBeUndefined();
+  });
+
+  test('应该更新任务', () => {
+    const updatedTask: Task = {
+      id: 1,
+      text: '学习React Hooks',
+      done: true,
+    };
+
+    const action: TaskAction = {
+      type: 'changed',
+      task: updatedTask,
+    };
+
+    const newState = tasksReducer(initialState, action);
+
+    expect(newState[0]).toEqual(updatedTask);
+  });
+
+  test('应该处理未知action', () => {
+    const action = { type: 'unknown' } as any;
+
+    expect(() => tasksReducer(initialState, action))
+      .toThrow('未知 action: unknown');
+  });
+});
+```
+
+### 测试组件
+
+```typescript
+// TaskApp.test.tsx
+import { render, screen, fireEvent } from '@testing-library/react';
+import TaskApp from './TaskApp';
+
+describe('TaskApp', () => {
+  test('应该渲染任务列表', () => {
+    render(<TaskApp />);
+
+    expect(screen.getByText('任务列表')).toBeInTheDocument();
+  });
+
+  test('应该添加新任务', () => {
+    render(<TaskApp />);
+
+    const input = screen.getByPlaceholderText('添加任务');
+    const button = screen.getByText('添加');
+
+    fireEvent.change(input, { target: { value: '新任务' } });
+    fireEvent.click(button);
+
+    expect(screen.getByText('新任务')).toBeInTheDocument();
+  });
+});
+```
+
+## 🔍 调试技巧
+
+### 1. 使用Redux DevTools
+
+```typescript
+// 安装 @reduxjs/toolkit 来使用 Redux DevTools
+import { useReducer } from 'react';
+
+// 增强的useReducer，支持Redux DevTools
+function useReducerWithDevTools<S, A>(
+  reducer: (state: S, action: A) => S,
+  initialState: S,
+  name: string = 'useReducer'
+) {
+  const [state, dispatch] = useReducer(reducer, initialState);
+
+  // 在开发环境中启用DevTools
+  if (process.env.NODE_ENV === 'development' && window.__REDUX_DEVTOOLS_EXTENSION__) {
+    const devTools = window.__REDUX_DEVTOOLS_EXTENSION__.connect({ name });
+
+    const enhancedDispatch = (action: A) => {
+      dispatch(action);
+      devTools.send(action, reducer(state, action));
+    };
+
+    return [state, enhancedDispatch] as const;
+  }
+
+  return [state, dispatch] as const;
+}
+```
+
+### 2. 添加日志中间件
+
+```typescript
+// 日志中间件
+function withLogging<S, A>(
+  reducer: (state: S, action: A) => S
+) {
+  return (state: S, action: A): S => {
+    console.group(`Action: ${(action as any).type}`);
+    console.log('Previous State:', state);
+    console.log('Action:', action);
+
+    const newState = reducer(state, action);
+
+    console.log('Next State:', newState);
+    console.groupEnd();
+
+    return newState;
+  };
+}
+
+// 使用
+const [state, dispatch] = useReducer(
+  withLogging(tasksReducer),
+  initialState
+);
+```
+
+### 3. 状态验证
+
+```typescript
+// 状态验证中间件
+function withValidation<S, A>(
+  reducer: (state: S, action: A) => S,
+  validator: (state: S) => boolean
+) {
+  return (state: S, action: A): S => {
+    const newState = reducer(state, action);
+
+    if (!validator(newState)) {
+      console.error('Invalid state detected:', newState);
+      throw new Error('State validation failed');
+    }
+
+    return newState;
+  };
+}
+
+// 验证函数示例
+const validateTasksState = (state: Task[]): boolean => {
+  return Array.isArray(state) &&
+         state.every(task =>
+           typeof task.id === 'number' &&
+           typeof task.text === 'string' &&
+           typeof task.done === 'boolean'
+         );
+};
 ```
 
 ## 🎯 最佳实践模式
@@ -684,6 +977,222 @@ function TaskApp() {
     </div>
   );
 }
+```
+
+## ❓ 常见问题解答 (FAQ)
+
+### Q1: 什么时候应该使用 useReducer 而不是 useState？
+
+**A:** 考虑使用 useReducer 的场景：
+- 状态逻辑复杂，包含多个子值
+- 下一个状态依赖于之前的状态
+- 多个事件处理程序以相似方式修改状态
+- 需要更好的调试和测试能力
+- 状态更新经常出现问题
+
+### Q2: useReducer 的性能如何？
+
+**A:** useReducer 的性能特点：
+- 与 useState 性能基本相同
+- Reducer 函数在每次渲染时都会被调用
+- 可以通过 useMemo 和 useCallback 优化
+- 对于复杂状态，可能比多个 useState 更高效
+
+### Q3: 如何处理异步操作？
+
+**A:** 几种处理异步操作的方式：
+
+```typescript
+// 方式1: 在事件处理程序中处理异步
+const handleSubmit = async (data: FormData) => {
+  dispatch({ type: 'loading/start' });
+
+  try {
+    const result = await api.submit(data);
+    dispatch({ type: 'submit/success', payload: result });
+  } catch (error) {
+    dispatch({ type: 'submit/error', payload: error.message });
+  }
+};
+
+// 方式2: 使用 useEffect 处理副作用
+useEffect(() => {
+  if (state.shouldFetch) {
+    fetchData().then(data => {
+      dispatch({ type: 'data/loaded', payload: data });
+    });
+  }
+}, [state.shouldFetch]);
+```
+
+### Q4: 如何在多个组件间共享 reducer 状态？
+
+**A:** 结合 Context API 使用：
+
+```typescript
+// 创建 Context
+const TasksContext = createContext<{
+  state: TasksState;
+  dispatch: Dispatch<TaskAction>;
+} | null>(null);
+
+// Provider 组件
+export const TasksProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const [state, dispatch] = useReducer(tasksReducer, initialState);
+
+  return (
+    <TasksContext.Provider value={{ state, dispatch }}>
+      {children}
+    </TasksContext.Provider>
+  );
+};
+
+// 自定义 Hook
+export const useTasks = () => {
+  const context = useContext(TasksContext);
+  if (!context) {
+    throw new Error('useTasks must be used within TasksProvider');
+  }
+  return context;
+};
+```
+
+### Q5: 如何调试 reducer 相关的问题？
+
+**A:** 调试技巧：
+1. 使用 Redux DevTools Extension
+2. 在 reducer 中添加 console.log
+3. 使用日志中间件
+4. 编写单元测试
+5. 使用 React Developer Tools
+
+### Q6: reducer 函数可以是异步的吗？
+
+**A:** 不可以。Reducer 必须是同步的纯函数：
+- 不能包含异步操作
+- 不能产生副作用
+- 必须返回新的状态对象
+- 相同输入必须产生相同输出
+
+### Q7: 如何处理深层嵌套的状态更新？
+
+**A:** 几种解决方案：
+
+```typescript
+// 方式1: 使用 Immer
+import { useImmerReducer } from 'use-immer';
+
+// 方式2: 拆分状态
+const [userState, userDispatch] = useReducer(userReducer, initialUserState);
+const [settingsState, settingsDispatch] = useReducer(settingsReducer, initialSettingsState);
+
+// 方式3: 使用辅助函数
+const updateNestedState = (state, path, value) => {
+  // 深度更新逻辑
+};
+```
+
+### Q8: useReducer 与 Redux 有什么区别？
+
+**A:** 主要区别：
+
+| 特性 | useReducer | Redux |
+|------|------------|-------|
+| **复杂度** | 简单，内置于React | 复杂，需要额外库 |
+| **中间件** | 需要自己实现 | 丰富的中间件生态 |
+| **DevTools** | 需要手动集成 | 原生支持 |
+| **时间旅行** | 不支持 | 支持 |
+| **全局状态** | 需要Context | 原生支持 |
+| **学习曲线** | 较低 | 较高 |
+
+### Q9: 如何测试使用 useReducer 的组件？
+
+**A:** 测试策略：
+1. 单独测试 reducer 函数
+2. 使用 React Testing Library 测试组件
+3. 模拟用户交互
+4. 验证状态变化
+
+### Q10: 性能优化的最佳实践？
+
+**A:** 优化建议：
+- 使用 useMemo 缓存派生状态
+- 使用 useCallback 缓存事件处理程序
+- 避免在 render 中创建新对象
+- 考虑状态拆分
+- 使用 React.memo 优化子组件
+
+## 🔗 与 Context API 结合使用
+
+### 全局状态管理模式
+
+```typescript
+// store/TasksContext.tsx
+interface TasksContextType {
+  state: TasksState;
+  dispatch: Dispatch<TaskAction>;
+  // 派生状态
+  completedCount: number;
+  activeCount: number;
+  // 便捷方法
+  addTask: (text: string) => void;
+  toggleTask: (id: number) => void;
+  deleteTask: (id: number) => void;
+}
+
+export const TasksProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const [state, dispatch] = useReducer(tasksReducer, initialState);
+
+  // 派生状态
+  const completedCount = useMemo(() =>
+    state.filter(task => task.done).length,
+    [state]
+  );
+
+  const activeCount = useMemo(() =>
+    state.filter(task => !task.done).length,
+    [state]
+  );
+
+  // 便捷方法
+  const addTask = useCallback((text: string) => {
+    dispatch({
+      type: 'added',
+      id: Date.now(),
+      text,
+    });
+  }, []);
+
+  const toggleTask = useCallback((id: number) => {
+    const task = state.find(t => t.id === id);
+    if (task) {
+      dispatch({
+        type: 'changed',
+        task: { ...task, done: !task.done },
+      });
+    }
+  }, [state]);
+
+  const deleteTask = useCallback((id: number) => {
+    dispatch({ type: 'deleted', id });
+  }, []);
+
+  const value: TasksContextType = {
+    state,
+    dispatch,
+    completedCount,
+    activeCount,
+    addTask,
+    toggleTask,
+    deleteTask,
+  };
+
+  return (
+    <TasksContext.Provider value={value}>
+      {children}
+    </TasksContext.Provider>
+  );
+};
 ```
 
 ---
