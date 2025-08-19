@@ -1,4 +1,4 @@
-import { MessengerState, MessengerAction } from '../types';
+import type { MessengerState, MessengerAction } from '../types';
 
 export const initialState: MessengerState = {
   selectedId: 0,
