@@ -41,7 +41,7 @@ class SimpleTestRunner {
         try {
           actual();
           throw new Error('Expected function to throw, but it did not');
-        } catch (error) {
+        } catch (error: any) {
           if (expectedError && !error.message.includes(expectedError)) {
             throw new Error(`Expected error to contain "${expectedError}", but got "${error.message}"`);
           }
@@ -65,17 +65,17 @@ class SimpleTestRunner {
 
   run() {
     this.results = [];
-    
+
     for (const test of this.tests) {
       try {
         test.fn();
         this.results.push({ name: test.name, passed: true });
         console.log(`✅ ${test.name}`);
-      } catch (error) {
-        this.results.push({ 
-          name: test.name, 
-          passed: false, 
-          error: error.message 
+      } catch (error: any) {
+        this.results.push({
+          name: test.name,
+          passed: false,
+          error: error.message
         });
         console.log(`❌ ${test.name}: ${error.message}`);
       }
@@ -83,9 +83,9 @@ class SimpleTestRunner {
 
     const passed = this.results.filter(r => r.passed).length;
     const total = this.results.length;
-    
+
     console.log(`\n📊 Test Results: ${passed}/${total} passed`);
-    
+
     if (passed === total) {
       console.log('🎉 All tests passed!');
     } else {
