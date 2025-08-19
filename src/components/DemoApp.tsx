@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import TaskApp from './TaskApp/TaskApp';
 import Messenger from './Messenger/Messenger';
-import TestDemo from './TestDemo';
 import './DemoApp.css';
 
 type DemoType = 'tasks' | 'messenger' | 'custom' | 'tests';
@@ -15,8 +14,6 @@ export default function DemoApp() {
         return <TaskApp />;
       case 'messenger':
         return <Messenger />;
-      case 'tests':
-        return <TestDemo />;
       case 'custom':
         return (
           <div className="custom-demo">
@@ -70,12 +67,6 @@ export default function DemoApp() {
               onClick={() => setActiveDemo('messenger')}
             >
               消息应用
-            </button>
-            <button
-              className={`nav-button ${activeDemo === 'tests' ? 'active' : ''}`}
-              onClick={() => setActiveDemo('tests')}
-            >
-              测试演示
             </button>
             <button
               className={`nav-button ${activeDemo === 'custom' ? 'active' : ''}`}
