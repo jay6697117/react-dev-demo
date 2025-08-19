@@ -1,12 +1,12 @@
 import DemoApp from './components/DemoApp';
-import DemoApp1 from './components/DemoApp1';
+import Footer from './components/Footer';
 import './App.css';
 
 function App() {
   return (
     <>
       <DemoApp />
-      <DemoApp1 />
+      <Footer />
     </>
   );
 }
