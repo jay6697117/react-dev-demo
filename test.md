@@ -1,0 +1,7769 @@
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑
+# React Reducer 状态管理详解
+
+> 基于 React 官方文档：迁移状态逻辑至 Reducer 中
+>
+> 文档来源：https://zh-hans.react.dev/learn/extracting-state-logic-into-a-reducer
+
+## 📖 概述
+
+对于拥有许多状态更新逻辑的组件来说，过于分散的事件处理程序可能会令人不知所措。对于这种情况，你可以将组件的所有状态更新逻辑整合到一个外部函数中，这个函数叫作 **reducer**。
+
+## 🎯 学习目标
+
+- 什么是 reducer 函数
+- 如何将 `useState` 重构成 `useReducer`
+- 什么时候使用 reducer
+- 如何编写一个好的 reducer
+
+## 🔧 使用 Reducer 整合状态逻辑

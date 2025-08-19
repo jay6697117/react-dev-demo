@@ -600,14 +600,16 @@ const appReducer = (state: AppState, action: AppAction): AppState => {
 };
 ```
 
-## 🧪 测试示例
+## 🧪 测试策略
+
+虽然本项目没有包含测试文件，但以下是测试 useReducer 相关代码的最佳实践：
 
 ### 测试Reducer函数
 
-```typescript
-// tasksReducer.test.ts
-import { tasksReducer, TaskAction, Task } from './tasksReducer';
+Reducer 函数是纯函数，非常适合单元测试：
 
+```typescript
+// 测试示例（仅供参考）
 describe('tasksReducer', () => {
   const initialState: Task[] = [
     { id: 1, text: '学习React', done: false },
@@ -642,50 +644,23 @@ describe('tasksReducer', () => {
     expect(newState).toHaveLength(1);
     expect(newState.find(t => t.id === 1)).toBeUndefined();
   });
-
-  test('应该更新任务', () => {
-    const updatedTask: Task = {
-      id: 1,
-      text: '学习React Hooks',
-      done: true,
-    };
-
-    const action: TaskAction = {
-      type: 'changed',
-      task: updatedTask,
-    };
-
-    const newState = tasksReducer(initialState, action);
-
-    expect(newState[0]).toEqual(updatedTask);
-  });
-
-  test('应该处理未知action', () => {
-    const action = { type: 'unknown' } as any;
-
-    expect(() => tasksReducer(initialState, action))
-      .toThrow('未知 action: unknown');
-  });
 });
 ```
 
 ### 测试组件
 
-```typescript
-// TaskApp.test.tsx
-import { render, screen, fireEvent } from '@testing-library/react';
-import TaskApp from './TaskApp';
+使用 React Testing Library 测试使用 useReducer 的组件：
 
+```typescript
+// 测试示例（仅供参考）
 describe('TaskApp', () => {
   test('应该渲染任务列表', () => {
     render(<TaskApp />);
-
     expect(screen.getByText('任务列表')).toBeInTheDocument();
   });
 
   test('应该添加新任务', () => {
     render(<TaskApp />);
-
     const input = screen.getByPlaceholderText('添加任务');
     const button = screen.getByText('添加');
 
@@ -1063,8 +1038,8 @@ export const useTasks = () => {
 1. 使用 Redux DevTools Extension
 2. 在 reducer 中添加 console.log
 3. 使用日志中间件
-4. 编写单元测试
-5. 使用 React Developer Tools
+4. 使用 React Developer Tools
+5. 考虑添加测试来验证 reducer 逻辑
 
 ### Q6: reducer 函数可以是异步的吗？
 
@@ -1108,10 +1083,11 @@ const updateNestedState = (state, path, value) => {
 ### Q9: 如何测试使用 useReducer 的组件？
 
 **A:** 测试策略：
-1. 单独测试 reducer 函数
+1. 单独测试 reducer 函数（推荐使用 Jest）
 2. 使用 React Testing Library 测试组件
 3. 模拟用户交互
 4. 验证状态变化
+5. 可以考虑添加测试框架如 Vitest 或 Jest
 
 ### Q10: 性能优化的最佳实践？
 

@@ -27,10 +27,14 @@ src/
 │   └── index.ts         # 所有类型定义
 ├── hooks/               # 自定义Hooks
 │   └── useCustomReducer.ts # 自定义useReducer实现
-├── __tests__/           # 测试文件
-│   ├── tasksReducer.test.ts
-│   └── messengerReducer.test.ts
-└── README.md           # 项目说明
+├── utils/               # 工具函数
+├── assets/              # 静态资源
+│   └── react.svg        # React图标
+├── App.tsx              # 主应用组件
+├── App.css              # 主应用样式
+├── main.tsx             # 应用入口
+├── index.css            # 全局样式
+└── vite-env.d.ts        # Vite类型定义
 ```
 
 ## 🚀 快速开始
@@ -45,9 +49,14 @@ src/
    pnpm dev
    ```
 
-3. **运行测试**
+3. **代码检查**
    ```bash
-   pnpm test
+   pnpm lint
+   ```
+
+4. **构建项目**
+   ```bash
+   pnpm build
    ```
 
 ## 📚 演示内容
@@ -70,7 +79,8 @@ src/
 ## 🔧 技术特性
 
 - **TypeScript支持**: 完整的类型定义
-- **测试覆盖**: 包含reducer函数的单元测试
+- **现代构建工具**: 使用Vite进行快速开发和构建
+- **代码质量**: ESLint配置确保代码规范
 - **响应式设计**: 适配移动端和桌面端
 - **模块化架构**: 清晰的文件组织结构
 - **最佳实践**: 遵循React和TypeScript最佳实践
@@ -79,7 +89,7 @@ src/
 
 - 查看 `React-Reducer状态管理详解.md` 了解详细的理论知识
 - 查看源码了解实际实现
-- 运行测试了解如何测试reducer
+- 参考文档中的测试示例了解如何测试reducer
 
 ## 🎯 核心概念演示
 
@@ -87,7 +97,7 @@ src/
 2. **不可变更新**: 使用扩展运算符和数组方法进行不可变更新
 3. **Action设计**: 描述用户行为而不是状态变化
 4. **类型安全**: 使用TypeScript确保类型安全
-5. **测试策略**: 独立测试reducer函数
+5. **组件分离**: 状态逻辑与UI逻辑清晰分离
 
 ## 🔍 代码亮点
 
