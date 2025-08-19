@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { testRunner, test, expect, describe } from '../utils/testRunner';
 import { tasksReducer } from '../reducers/tasksReducer';
 import { messengerReducer, initialState } from '../reducers/messengerReducer';
-import { Task, TaskAction, MessengerAction } from '../types';
+import type { Task, TaskAction, MessengerAction } from '../types';
 
 export default function TestDemo() {
   const [testResults, setTestResults] = useState<any[]>([]);
