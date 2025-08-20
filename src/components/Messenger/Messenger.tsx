@@ -1,5 +1,5 @@
 import { useReducer } from 'react';
-import { Contact } from '../../types';
+import type { Contact } from '../../types';
 import { messengerReducer, initialState } from '../../reducers/messengerReducer';
 import Chat from './Chat';
 import ContactList from './ContactList';
