@@ -383,6 +383,7 @@ export function messengerReducer(state, action) {
 }
 ```
 
+### mark as pin......
 ### 组件实现
 
 ```javascript
