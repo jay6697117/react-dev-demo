@@ -495,7 +495,6 @@ function dispatch(action) {
 }
 ```
 
-### mark as pin......
 ## 🔷 TypeScript 类型定义
 
 ### 基础类型定义
@@ -808,6 +807,7 @@ export const taskActions = {
 dispatch(taskActions.add(nextId++, text));
 ```
 
+### mark as pin......
 ### 3. 复杂状态结构
 
 ```javascript
