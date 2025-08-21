@@ -383,7 +383,6 @@ export function messengerReducer(state, action) {
 }
 ```
 
-### mark as pin......
 ### 组件实现
 
 ```javascript
@@ -496,6 +495,7 @@ function dispatch(action) {
 }
 ```
 
+### mark as pin......
 ## 🔷 TypeScript 类型定义
 
 ### 基础类型定义
